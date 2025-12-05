@@ -1,0 +1,148 @@
+
+body {
+  background: #fdf9f7;
+  color: #4a3f3c;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: "Playfair Display", serif;
+  color: #3c302d;
+  letter-spacing: 0.03em;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+a {
+  text-decoration: none;
+  color: #d58e7d;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #c26f60;
+}
+
+
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+
+.card-white {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #f0e1da;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+  box-shadow: 0px 16px 36px rgba(230, 209, 199, 0.6);
+  text-align: center;
+}
+
+
+#img-profile {
+  width: 130px;
+  margin: 18px 0;
+}
+
+.img-circle {
+  border-radius: 50%;
+}
+
+.img-shadowed {
+  box-shadow: 0px 16px 35px rgba(0, 0, 0, 0.18);
+}
+
+
+.btn-primary {
+  display: inline-block;
+  background: #d58e7d;
+  color: #fffaf8;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0px 12px 28px rgba(213, 142, 125, 0.55);
+  opacity: 0.96;
+}
+
+.btn-outline {
+  display: inline-block;
+  border-radius: 999px;
+  border: 1px solid #d58e7d;
+  padding: 10px 22px;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  font-weight: 400;
+  color: #d58e7d;
+  margin-top: 10px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #d58e7d;
+  color: #fffaf8;
+}
+
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin: 10px 0 0;
+}
+
+.list-inline li {
+  display: inline;
+  padding: 0 12px;
+}
+
+.list-inline i {
+  margin-right: 6px;
+}
+
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+
+  .card-white {
+    padding: 22px 20px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
